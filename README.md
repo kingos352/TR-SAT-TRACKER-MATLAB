@@ -90,6 +90,6 @@ Developed by **Ersan Yüksekkaya** under the **MIT License**.
 ---
 
 <p align="center">
-  <i>"Göklerin hakimi olun."</i>
+  <i>"İstikbaliniz gölerin de ötesinde olsun."</i>
 </p>
 #
