@@ -90,6 +90,6 @@ Developed by **Ersan Yüksekkaya** under the **MIT License**.
 ---
 
 <p align="center">
-  <i>"İstikbaliniz gölerin de ötesinde olsun."</i>
+  <i>"İstikbaliniz göklerin de ötesinde olsun. / Your freedom be above the sky"</i>
 </p>
-#
+
